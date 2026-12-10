@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:57:57Z",
+  "generated_at": "2026-12-10T16:10:33Z",
   "username": "stephenleo",
   "days": {
     "2026-03-25": {
@@ -645,19 +645,19 @@
     "2026-12-09": {
       "sessions": 8,
       "active_minutes": 112,
-      "input_tokens": 18726,
-      "output_tokens": 69835,
-      "cache_read_tokens": 6933227,
-      "cache_creation_tokens": 387857,
+      "input_tokens": 18818,
+      "output_tokens": 77978,
+      "cache_read_tokens": 9737410,
+      "cache_creation_tokens": 410522,
       "models": {
         "gpt-5.6-terra": 64,
         "claude-haiku-5-5": 10440,
         "claude-opus-5-5": 52977,
-        "claude-sonnet-5-5": 6354
+        "claude-sonnet-5-5": 14497
       },
       "longest_session_minutes": 112,
       "message_count": 0,
-      "tool_uses": 91,
+      "tool_uses": 135,
       "harnesses": {
         "codex": {
           "input_tokens": 18544,
@@ -665,9 +665,9 @@
           "cache_creation_tokens": 0
         },
         "claude": {
-          "input_tokens": 182,
-          "output_tokens": 69771,
-          "cache_creation_tokens": 387857
+          "input_tokens": 274,
+          "output_tokens": 77914,
+          "cache_creation_tokens": 410522
         }
       }
     },
@@ -11957,7 +11957,14 @@
       "issues": 0,
       "prs": 3,
       "reviews": 0,
-      "total": 22
+      "total": 24
+    },
+    "2026-12-10": {
+      "commits": 0,
+      "issues": 3,
+      "prs": 2,
+      "reviews": 0,
+      "total": 5
     }
   }
 }
