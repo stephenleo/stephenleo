@@ -28,22 +28,3 @@ Most people call me Leo
 - 🏆 Recognition: LinkedIn Top Voice (blue badge) in 2025, and Top Writer in Artificial Intelligence on Medium multiple times.
 
 Let's connect on [LinkedIn](https://www.linkedin.com/in/marie-stephen-leo/).
-
-My Vibestats:
-- My Vibestats dashboard visualizes my work with AI coding agents across multiple machines and currently supports Claude Code and Codex. 🌟 GitHub: [stephenleo/vibestats](https://github.com/stephenleo/vibestats)
-  
-<!-- vibestats-start -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/heatmap-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/heatmap.svg" />
-  <img src="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/heatmap.svg" alt="vibestats heatmap" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/github-contributions-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/github-contributions.svg" />
-  <img src="https://raw.githubusercontent.com/stephenleo/stephenleo/main/vibestats/github-contributions.svg" alt="GitHub contributions heatmap including private contributions" />
-</picture>
-
-[View interactive dashboard →](https://vibestats.dev/stephenleo)
-<!-- vibestats-end -->
